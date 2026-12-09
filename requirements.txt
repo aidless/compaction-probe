@@ -1,0 +1,3 @@
+# No third-party runtime dependencies.
+# Every Python import resolves to the standard library or to a module shipped
+# in this repository (AST scan, 2026-12-09).
